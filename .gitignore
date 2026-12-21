@@ -1,0 +1,11 @@
+# Never commit participant data
+*.txt
+!data/Library/Objs/Web/**/LICENSE*.txt
+!data/Library/Objs/Web/**/README.txt
+*.pdf
+*.csv
+*.dat
+MazeSuite_results/
+MazeTask/*.txt
+Thumbs.db
+.DS_Store

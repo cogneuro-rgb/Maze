@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="mazeweb-static" content="site.json">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MazeWeb Analyzer</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/app.css">
+<style>
+  body { display: flex; flex-direction: column; height: 100vh; }
+  .main { flex: 1; display: grid; grid-template-columns: 300px 1fr; min-height: 0; }
+  .side { border-right: 1px solid var(--line); background: var(--panel); padding: 1rem; overflow: auto; }
+  .content { display: grid; grid-template-rows: minmax(300px, 1fr) minmax(180px, 38%); min-height: 0; }
+  .plotwrap { position: relative; min-height: 0; background: #fff; border-bottom: 1px solid var(--line); }
+  #plot { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .plotbar { position: absolute; left: .75rem; right: .75rem; bottom: .6rem; display: flex; gap: .6rem; align-items: center; background: rgba(255,255,255,.92); padding: .35rem .6rem; border: 1px solid var(--line); border-radius: 6px; font-size: .85rem; }
+  .plotbar input[type=range] { flex: 1; }
+  .legend { position: absolute; top: .6rem; right: .75rem; background: rgba(255,255,255,.92); border: 1px solid var(--line); border-radius: 6px; padding: .4rem .6rem; font-size: .8rem; max-height: 40%; overflow: auto; }
+  .legend span.sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: .35rem; vertical-align: middle; }
+  .tablewrap { overflow: auto; background: var(--panel); }
+  #files { max-height: 260px; overflow: auto; border: 1px solid var(--line); border-radius: 6px; padding: .3rem .5rem; font-size: .82rem; }
+  #files label { margin: .15rem 0; color: var(--ink); display: flex; gap: .4rem; align-items: center; }
+  .drop { border: 2px dashed var(--line); border-radius: 8px; padding: .8rem; text-align: center; font-size: .85rem; color: var(--muted); margin-top: .6rem; }
+  .drop.over { border-color: var(--accent); background: #eef4ff; }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand">MazeWeb</span>
+  <nav><a href="index.html">Home</a><a href="walker.html">Walker</a><a href="walker.html?display=anaglyph">Walker 3D</a><a href="analyzer.html" class="on">Analyzer</a><a href="maker.html">Maker</a></nav>
+  <span class="spacer"></span>
+  <button class="small" id="pdfBtn" disabled>PDF report</button>
+  <button class="small" id="csvBtn" disabled>Export CSV</button>
+</div>
+<div class="main">
+  <div class="side">
+    <h2>Maze</h2>
+    <select id="mazeSel"><option value="">(detect from logs)</option></select>
+    <div class="small muted" id="mazeNote" style="margin-top:.3rem"></div>
+
+    <h2 style="margin-top:1.2rem">Result logs</h2>
+    <select id="dirSel"></select>
+    <input type="text" id="filter" placeholder="Filter file names…" style="margin-top:.5rem">
+    <div class="actions" style="margin-top:.5rem">
+      <button class="small" id="allBtn">Tick all shown</button>
+      <button class="small" id="noneBtn">None</button>
+      <button class="small primary" id="loadBtn">Load ticked</button>
+    </div>
+    <div id="files" style="margin-top:.5rem"></div>
+    <div class="drop" id="drop">…or drop log .txt files here<br><input type="file" id="fileIn" multiple accept=".txt" style="margin-top:.4rem"></div>
+
+    <h2 style="margin-top:1.2rem">View</h2>
+    <label style="color:var(--ink)"><input type="checkbox" id="heat"> Heat map of time spent</label>
+    <label style="color:var(--ink)"><input type="checkbox" id="showEvents" checked> Mark events (object collected)</label>
+    <p class="small muted">Click rows to show paths. Ctrl/Shift-click to compare several.</p>
+    <button class="small" id="selParticipant">Select all trials of this participant</button>
+    <p class="small muted">PDF report: select a participant's trials (e.g. their 3 runs), then press <b>PDF report</b> at the top. Works for logs from the desktop MazeWalker too.</p>
+  </div>
+  <div class="content">
+    <div class="plotwrap">
+      <canvas id="plot"></canvas>
+      <div class="legend hidden" id="legend"></div>
+      <div class="plotbar"><button class="small" id="playBtn">▶</button><input type="range" id="scrub" min="0" max="1000" value="1000"><span id="tlabel">—</span></div>
+    </div>
+    <div class="tablewrap">
+      <table><thead id="thead"></thead><tbody id="tbody"><tr><td class="muted">Load some logs to begin.</td></tr></tbody></table>
+    </div>
+  </div>
+</div>
+<script src="vendor/jspdf.umd.min.js"></script>
+<script type="module" src="js/analyzer.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="mazeweb-static" content="site.json">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MazeWeb</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="topbar">
+  <span class="brand">MazeWeb</span>
+  <nav><a href="index.html" class="on">Home</a><a href="walker.html">Walker</a><a href="walker.html?display=anaglyph">Walker 3D</a><a href="analyzer.html">Analyzer</a><a href="maker.html">Maker</a></nav>
+  <span class="spacer"></span><span class="small" id="root" style="opacity:.75"></span>
+</div>
+<div class="wrap">
+  <h1>MazeWeb</h1>
+  <p class="muted">A browser version of the lab's MazeSuite tools. It opens the same <code>.maz</code> files, uses the same <code>Library</code> textures and models, and writes walker logs in the same text format, so existing analysis scripts and MazeAnalyzer keep working.</p>
+
+  <div class="cards">
+    <a class="card" href="walker.html">
+      <div class="tag">Run a participant</div>
+      <h2>Walker</h2>
+      <p class="muted small">Pick a maze, enter the participant ID, and run the session full-screen. The log is saved to <code>MazeSuite_results</code> as <code>ID_session.txt</code>.</p>
+    </a>
+    <a class="card" href="walker.html?display=anaglyph">
+      <div class="tag">Run a participant in 3D</div>
+      <h2>Walker 3D <span style="color:#d22">red</span>-<span style="color:#0aa">cyan</span></h2>
+      <p class="muted small">The same walker, shown in stereo 3D for red-cyan (anaglyph) glasses: red lens on the left eye. Logs, trials and the PDF report work exactly as in the Walker.</p>
+    </a>
+    <a class="card" href="analyzer.html">
+      <div class="tag">Look at results</div>
+      <h2>Analyzer</h2>
+      <p class="muted small">Load result logs, see each path drawn over the maze, compare time, distance and success, and export a CSV of all sessions.</p>
+    </a>
+    <a class="card" href="maker.html">
+      <div class="tag">Build a maze</div>
+      <h2>Maker</h2>
+      <p class="muted small">Draw walls on a grid, set the floor, start point, goal region and objects, preview in 3D, and save a <code>.maz</code> file.</p>
+    </a>
+  </div>
+
+  <div class="card" style="margin-top:1.25rem">
+    <h2>Mazes found</h2>
+    <div id="mazes" class="small muted">Loading…</div>
+  </div>
+
+  <div class="card" style="margin-top:1rem">
+    <h2>Notes</h2>
+    <ul class="small" id="labNotes">
+      <li>Start the server with <code>Start-MazeWeb.bat</code> (or <code>python serve.py</code>). Use <code>python serve.py --lan</code> to let other lab computers open it.</li>
+      <li>Textures, models and sounds are found by file name: first next to the maze, then in <code>Library</code>, then anywhere under this folder. If a maze shows plain walls, unzip its asset pack (for example <code>A-MAZing-Mall.zip</code>) into this folder.</li>
+      <li>Logs are never overwritten. If a file name is taken, a number is added, e.g. <code>P01_1(1).txt</code>.</li>
+    </ul>
+    <ul class="small hidden" id="onlineNotes">
+      <li>This is the online version: everything runs in your browser and nothing is uploaded.</li>
+      <li>Logs (<code>.txt</code>, MazeWalker format) and the PDF report are <b>downloaded to this computer</b> (normally the Downloads folder). Allow multiple downloads if the browser asks.</li>
+      <li>The Analyzer reads log files you choose or drop on it, and the logs of the run just finished in this tab.</li>
+      <li>Mazes saved in the Maker are downloaded as <code>.maz</code> files; they also open in the desktop MazeWalker.</li>
+      <li>Use coded participant IDs (e.g. P01), not names.</li>
+    </ul>
+  </div>
+</div>
+<script type="module">
+  import { STATIC } from './js/backend.js';
+  if (STATIC) { document.getElementById('labNotes').classList.add('hidden'); document.getElementById('onlineNotes').classList.remove('hidden'); }
+  try {
+    const info = await (await fetch('/api/info')).json();
+    document.getElementById('root').textContent = info.root;
+    const { mazes } = await (await fetch('/api/mazes')).json();
+    document.getElementById('mazes').innerHTML = mazes.length
+      ? '<ul>' + mazes.map((m) => `<li><a href="walker.html?maze=${encodeURIComponent(m)}">${m.replace(/</g, '&lt;')}</a></li>`).join('') + '</ul>'
+      : 'No .maz files found.';
+  } catch {
+    document.getElementById('mazes').innerHTML = '<div class="note bad">The MazeWeb server is not running. Start <code>Start-MazeWeb.bat</code> and open <code>http://127.0.0.1:8765/</code>.</div>';
+  }
+</script>
+</body>
+</html>
