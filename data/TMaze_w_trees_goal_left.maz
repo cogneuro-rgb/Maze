@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MazeFile version="2.0" url="http://www.mazesuite.com">
+  <Info>
+    <Author name="Anonymous" comments="T-maze built from LongRoad_w_trees: stem 60, arms 30, goal at the end of the left arm" />
+  </Info>
+  <Global>
+    <Avatar scale="1" rotX="0" rotY="0" rotZ="0" />
+    <General />
+    <Speed moveSpeed="3" turnSpeed="45" />
+    <AmbientLight r="1" g="1" b="1" intensity="0.6" />
+    <StartMessage enabled="False" message="" />
+    <DefaultStartPosition id="1" />
+    <Timeout enabled="False" message="" timeoutValue="0" />
+    <PointOptions exitThreshold="0" messageText="" />
+    <PerspectiveSettings avatarHeight="0" cameraHeight="15" cameraMode="First-Person" fieldOfView="45" fixCameraX="False" fixedCameraX="20" fixCameraZ="False" fixedCameraZ="20" topDownOrientation="North" xRayRendering="False" />
+    <Skybox id="100" />
+  </Global>
+  <ImageLibrary>
+    <Image id="100" file="skybox3.jpg" />
+    <Image id="101" file="3lane.jpg" />
+    <Image id="102" file="ground_grass.jpg" />
+    <Image id="103" file="hedge_Tile.jpg" />
+  </ImageLibrary>
+  <ModelLibrary>
+    <Model id="101" file="lowpolytree.obj" />
+  </ModelLibrary>
+  <AudioLibrary />
+  <MazeItems>
+    <Walls>
+      <Wall label="Stem side" id="1">
+        <MzPoint1 x="0" y="1" z="-2" texX="0" texY="0" />
+        <MzPoint2 x="0" y="-1" z="-2" texX="0" texY="1" />
+        <MzPoint3 x="60" y="-1" z="-2" texX="30" texY="1" />
+        <MzPoint4 x="60" y="1" z="-2" texX="30" texY="0" />
+        <Texture id="103" aspectRatio="1" flip="False" mode="Tile" rotation="0" tileSize="1" />
+        <Color r="1" g="1" b="1" />
+        <Appearance visible="True" />
+      </Wall>
+      <Wall label="Stem side" id="2">
+        <MzPoint1 x="0" y="1" z="2" texX="0" texY="0" />
+        <MzPoint2 x="0" y="-1" z="2" texX="0" texY="1" />
+        <MzPoint3 x="60" y="-1" z="2" texX="30" texY="1" />
+        <MzPoint4 x="60" y="1" z="2" texX="30" texY="0" />
+        <Texture id="103" aspectRatio="1" flip="False" mode="Tile" rotation="0" tileSize="1" />
+        <Color r="1" g="1" b="1" />
+        <Appearance visible="True" />
+      </Wall>
+      <Wall label="Behind start" id="3">
+        <MzPoint1 x="0" y="1" z="-2" texX="0" texY="0" />
+        <MzPoint2 x="0" y="-1" z="-2" texX="0" texY="1" />
+        <MzPoint3 x="0" y="-1" z="2" texX="2" texY="1" />
+        <MzPoint4 x="0" y="1" z="2" texX="2" texY="0" />
+        <Texture id="103" aspectRatio="1" flip="False" mode="Tile" rotation="0" tileSize="1" />
+        <Color r="1" g="1" b="1" />
+        <Appearance visible="True" />
+      </Wall>
+      <Wall label="Arm near side" id="4">
+        <MzPoint1 x="60" y="1" z="-32" texX="0" texY="0" />
+        <MzPoint2 x="60" y="-1" z="-32" texX="0" texY="1" />
+        <MzPoint3 x="60" y="-1" z="-2" texX="15" texY="1" />
+        <MzPoint4 x="60" y="1" z="-2" texX="15" texY="0" />
+        <Texture id="103" aspectRatio="1" flip="False" mode="Tile" rotation="0" tileSize="1" />
+        <Color r="1" g="1" b="1" />
+        <Appearance visible="True" />
+      </Wall>
+      <Wall label="Arm near side" id="5">
+        <MzPoint1 x="60" y="1" z="2" texX="0" texY="0" />
+        <MzPoint2 x="60" y="-1" z="2" texX="0" texY="1" />
+        <MzPoint3 x="60" y="-1" z="32" texX="15" texY="1" />
+        <MzPoint4 x="60" y="1" z="32" texX="15" texY="0" />
+        <Texture id="103" aspectRatio="1" flip="False" mode="Tile" rotation="0" tileSize="1" />
+        <Color r="1" g="1" b="1" />
+        <Appearance visible="True" />
+      </Wall>
+      <Wall label="Junction far side" id="6">
+        <MzPoint1 x="64" y="1" z="-32" texX="0" texY="0" />
+        <MzPoint2 x="64" y="-1" z="-32" texX="0" texY="1" />
+        <MzPoint3 x="64" y="-1" z="32" texX="32" texY="1" />
+        <MzPoint4 x="64" y="1" z="32" texX="32" texY="0" />
+        <Texture id="103" aspectRatio="1" flip="False" mode="Tile" rotation="0" tileSize="1" />
+        <Color r="1" g="1" b="1" />
+        <Appearance visible="True" />
+      </Wall>
+      <Wall label="Arm end" id="7">
+        <MzPoint1 x="60" y="1" z="-32" texX="0" texY="0" />
+        <MzPoint2 x="60" y="-1" z="-32" texX="0" texY="1" />
+        <MzPoint3 x="64" y="-1" z="-32" texX="2" texY="1" />
+        <MzPoint4 x="64" y="1" z="-32" texX="2" texY="0" />
+        <Texture id="103" aspectRatio="1" flip="False" mode="Tile" rotation="0" tileSize="1" />
+        <Color r="1" g="1" b="1" />
+        <Appearance visible="True" />
+      </Wall>
+      <Wall label="Arm end" id="8">
+        <MzPoint1 x="60" y="1" z="32" texX="0" texY="0" />
+        <MzPoint2 x="60" y="-1" z="32" texX="0" texY="1" />
+        <MzPoint3 x="64" y="-1" z="32" texX="2" texY="1" />
+        <MzPoint4 x="64" y="1" z="32" texX="2" texY="0" />
+        <Texture id="103" aspectRatio="1" flip="False" mode="Tile" rotation="0" tileSize="1" />
+        <Color r="1" g="1" b="1" />
+        <Appearance visible="True" />
+      </Wall>
+    </Walls>
+    <Floors>
+      <Floor label="Grass" id="1">
+        <MzPoint1 x="-40" y="-1.02" z="-72" texX="0" texY="0" texX_Ceiling="0" texY_Ceiling="0" />
+        <MzPoint2 x="104" y="-1.02" z="-72" texX="36" texY="0" texX_Ceiling="36" texY_Ceiling="0" />
+        <MzPoint3 x="104" y="-1.02" z="72" texX="36" texY="36" texX_Ceiling="36" texY_Ceiling="36" />
+        <MzPoint4 x="-40" y="-1.02" z="72" texX="0" texY="36" texX_Ceiling="0" texY_Ceiling="36" />
+        <FloorColor r="1" g="1" b="1" />
+        <FloorTexture id="102" aspectRatio="1" mode="Tile" rotation="0" tileSize="1" />
+        <CeilingColor r="1" g="1" b="1" />
+        <Appearance hasCeiling="False" ceilingHeight="2" visible="True" />
+      </Floor>
+      <Floor label="Road stem" id="2">
+        <MzPoint1 x="0" y="-1" z="-2" texX="0" texY="0" texX_Ceiling="0" texY_Ceiling="0" />
+        <MzPoint2 x="60" y="-1" z="-2" texX="0" texY="22.5" texX_Ceiling="0" texY_Ceiling="22.5" />
+        <MzPoint3 x="60" y="-1" z="2" texX="1" texY="22.5" texX_Ceiling="1" texY_Ceiling="22.5" />
+        <MzPoint4 x="0" y="-1" z="2" texX="1" texY="0" texX_Ceiling="1" texY_Ceiling="0" />
+        <FloorColor r="1" g="1" b="1" />
+        <FloorTexture id="101" aspectRatio="1" mode="Tile" rotation="0" tileSize="1" />
+        <CeilingColor r="1" g="1" b="1" />
+        <Appearance hasCeiling="False" ceilingHeight="2" visible="True" />
+      </Floor>
+      <Floor label="Road crossbar" id="3">
+        <MzPoint1 x="60" y="-1" z="-32" texX="0" texY="0" texX_Ceiling="0" texY_Ceiling="0" />
+        <MzPoint2 x="60" y="-1" z="32" texX="0" texY="24" texX_Ceiling="0" texY_Ceiling="24" />
+        <MzPoint3 x="64" y="-1" z="32" texX="1" texY="24" texX_Ceiling="1" texY_Ceiling="24" />
+        <MzPoint4 x="64" y="-1" z="-32" texX="1" texY="0" texX_Ceiling="1" texY_Ceiling="0" />
+        <FloorColor r="1" g="1" b="1" />
+        <FloorTexture id="101" aspectRatio="1" mode="Tile" rotation="0" tileSize="1" />
+        <CeilingColor r="1" g="1" b="1" />
+        <Appearance hasCeiling="False" ceilingHeight="2" visible="True" />
+      </Floor>
+    </Floors>
+    <StaticModels>
+      <StaticModel label="Tree" id="1">
+        <MzPoint x="5" y="0" z="-6" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="2">
+        <MzPoint x="5" y="0" z="6" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="3">
+        <MzPoint x="15" y="0" z="-6" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="4">
+        <MzPoint x="15" y="0" z="6" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="5">
+        <MzPoint x="25" y="0" z="-6" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="6">
+        <MzPoint x="25" y="0" z="6" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="7">
+        <MzPoint x="35" y="0" z="-6" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="8">
+        <MzPoint x="35" y="0" z="6" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="9">
+        <MzPoint x="45" y="0" z="-6" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="10">
+        <MzPoint x="45" y="0" z="6" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="11">
+        <MzPoint x="55" y="0" z="-6" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="12">
+        <MzPoint x="55" y="0" z="6" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="13">
+        <MzPoint x="68" y="0" z="-29" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="14">
+        <MzPoint x="56" y="0" z="-29" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="15">
+        <MzPoint x="68" y="0" z="-19" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="16">
+        <MzPoint x="56" y="0" z="-19" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="17">
+        <MzPoint x="68" y="0" z="-9" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="18">
+        <MzPoint x="56" y="0" z="-9" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="19">
+        <MzPoint x="68" y="0" z="1" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="20">
+        <MzPoint x="68" y="0" z="11" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="21">
+        <MzPoint x="56" y="0" z="11" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="22">
+        <MzPoint x="68" y="0" z="21" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="23">
+        <MzPoint x="56" y="0" z="21" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="24">
+        <MzPoint x="62" y="0" z="-36" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+      <StaticModel label="Tree" id="25">
+        <MzPoint x="62" y="0" z="36" />
+        <Model id="101" scale="6" rotX="0" rotY="0" rotZ="0" />
+        <Physics collision="True" kinematic="True" mass="1" />
+      </StaticModel>
+    </StaticModels>
+    <DynamicObjects />
+    <StartPositions>
+      <StartPosition label="Start (bottom of the T)" id="1">
+        <MzPoint x="3" y="0" z="0" />
+        <ViewAngle angle="0" vertAngle="0" randomAngle="False" randomVertAngle="False" />
+      </StartPosition>
+    </StartPositions>
+    <EndRegions>
+      <EndRegion label="Goal (left arm)" id="1">
+        <MzCoord x1="60" x2="64" z1="-32" z2="-28" y1="-1" y2="1" />
+        <Action returnValue="1" pointThreshold="0" successMessage="" />
+      </EndRegion>
+    </EndRegions>
+    <Lights />
+    <ActiveRegions />
+  </MazeItems>
+</MazeFile>
