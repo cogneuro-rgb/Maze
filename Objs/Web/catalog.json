@@ -1,0 +1,7163 @@
+{
+ "about": "CC0 (public domain) 3D models added for MazeWeb. Sources: Kenney Furniture Kit (https://opengameart.org/content/furniture-kit), Kenney Nature Kit 2.1 (https://opengameart.org/content/nature-kit), Kenney Food Kit (https://opengameart.org/content/food-kit), Kenney Car Kit 3.1 (https://opengameart.org/content/car-kit), Kenney Holiday Kit (https://opengameart.org/content/holiday-kit), Kenney Survival Kit (https://opengameart.org/content/survival-kit), Kenney Space Kit (https://opengameart.org/content/space-kit), Kenney Castle Kit (https://opengameart.org/content/castle-kit), Kenney Graveyard Kit 5.0 (https://opengameart.org/content/graveyard-kit), Kenney Pirate Kit 2.1 (https://opengameart.org/content/pirate-kit)",
+ "models": [
+  {
+   "file": "furn_bathroomCabinet.obj",
+   "name": "Bathroom Cabinet",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_bathroomMirror.obj",
+   "name": "Bathroom Mirror",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_bathroomSink.obj",
+   "name": "Bathroom Sink",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_bathtub.obj",
+   "name": "Bathtub",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_bear.obj",
+   "name": "Bear",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_bedBunk.obj",
+   "name": "Bed Bunk",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_bedDouble.obj",
+   "name": "Bed Double",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_bedSingle.obj",
+   "name": "Bed Single",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_bench.obj",
+   "name": "Bench",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_benchCushion.obj",
+   "name": "Bench Cushion",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_benchCushionLow.obj",
+   "name": "Bench Cushion Low",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_bookcaseClosed.obj",
+   "name": "Bookcase Closed",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_bookcaseClosedDoors.obj",
+   "name": "Bookcase Closed Doors",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_bookcaseClosedWide.obj",
+   "name": "Bookcase Closed Wide",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_bookcaseOpen.obj",
+   "name": "Bookcase Open",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_bookcaseOpenLow.obj",
+   "name": "Bookcase Open Low",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_books.obj",
+   "name": "Books",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_cabinetBed.obj",
+   "name": "Cabinet Bed",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_cabinetBedDrawer.obj",
+   "name": "Cabinet Bed Drawer",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_cabinetBedDrawerTable.obj",
+   "name": "Cabinet Bed Drawer Table",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_cabinetTelevision.obj",
+   "name": "Cabinet Television",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_cabinetTelevisionDoors.obj",
+   "name": "Cabinet Television Doors",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_cardboardBoxClosed.obj",
+   "name": "Cardboard Box Closed",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_cardboardBoxOpen.obj",
+   "name": "Cardboard Box Open",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_ceilingFan.obj",
+   "name": "Ceiling Fan",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_chair.obj",
+   "name": "Chair",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_chairCushion.obj",
+   "name": "Chair Cushion",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_chairDesk.obj",
+   "name": "Chair Desk",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_chairRounded.obj",
+   "name": "Chair Rounded",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_coatRack.obj",
+   "name": "Coat Rack",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_coatRackStanding.obj",
+   "name": "Coat Rack Standing",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_computerKeyboard.obj",
+   "name": "Computer Keyboard",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_computerMouse.obj",
+   "name": "Computer Mouse",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_computerScreen.obj",
+   "name": "Computer Screen",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_desk.obj",
+   "name": "Desk",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_deskCorner.obj",
+   "name": "Desk Corner",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_doorway.obj",
+   "name": "Doorway",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_doorwayFront.obj",
+   "name": "Doorway Front",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_doorwayOpen.obj",
+   "name": "Doorway Open",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_dryer.obj",
+   "name": "Dryer",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_floorCorner.obj",
+   "name": "Floor Corner",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_floorCornerRound.obj",
+   "name": "Floor Corner Round",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_floorFull.obj",
+   "name": "Floor Full",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_floorHalf.obj",
+   "name": "Floor Half",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenBar.obj",
+   "name": "Kitchen Bar",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenBarEnd.obj",
+   "name": "Kitchen Bar End",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenBlender.obj",
+   "name": "Kitchen Blender",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenCabinet.obj",
+   "name": "Kitchen Cabinet",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenCabinetCornerInner.obj",
+   "name": "Kitchen Cabinet Corner Inner",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenCabinetCornerRound.obj",
+   "name": "Kitchen Cabinet Corner Round",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenCabinetDrawer-1.obj",
+   "name": "Kitchen Cabinet Drawer 1",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenCabinetDrawer.obj",
+   "name": "Kitchen Cabinet Drawer",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenCabinetUpper.obj",
+   "name": "Kitchen Cabinet Upper",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenCabinetUpperCorner.obj",
+   "name": "Kitchen Cabinet Upper Corner",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenCabinetUpperDouble.obj",
+   "name": "Kitchen Cabinet Upper Double",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenCabinetUpperLow.obj",
+   "name": "Kitchen Cabinet Upper Low",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenCoffeeMachine.obj",
+   "name": "Kitchen Coffee Machine",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenFridge.obj",
+   "name": "Kitchen Fridge",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenFridgeBuiltIn.obj",
+   "name": "Kitchen Fridge Built In",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenFridgeSmall.obj",
+   "name": "Kitchen Fridge Small",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenMicrowave.obj",
+   "name": "Kitchen Microwave",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenSink.obj",
+   "name": "Kitchen Sink",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenStove.obj",
+   "name": "Kitchen Stove",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_kitchenStoveElectric.obj",
+   "name": "Kitchen Stove Electric",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_lampRoundFloor.obj",
+   "name": "Lamp Round Floor",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_lampRoundTable.obj",
+   "name": "Lamp Round Table",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_lampSquareCeiling.obj",
+   "name": "Lamp Square Ceiling",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_lampSquareFloor.obj",
+   "name": "Lamp Square Floor",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_lampSquareTable.obj",
+   "name": "Lamp Square Table",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_laptop.obj",
+   "name": "Laptop",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_loungeChair.obj",
+   "name": "Lounge Chair",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_loungeChairRelax.obj",
+   "name": "Lounge Chair Relax",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_loungeSofa.obj",
+   "name": "Lounge Sofa",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_loungeSofaCorner.obj",
+   "name": "Lounge Sofa Corner",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_loungeSofaLong.obj",
+   "name": "Lounge Sofa Long",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_loungeSofaOttoman.obj",
+   "name": "Lounge Sofa Ottoman",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_paneling.obj",
+   "name": "Paneling",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_pillow.obj",
+   "name": "Pillow",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_pillowLong.obj",
+   "name": "Pillow Long",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_plantSmall1.obj",
+   "name": "Plant Small1",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_plantSmall2.obj",
+   "name": "Plant Small2",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_plantSmall3.obj",
+   "name": "Plant Small3",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_pottedPlant.obj",
+   "name": "Potted Plant",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_radio.obj",
+   "name": "Radio",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_rugRectangle.obj",
+   "name": "Rug Rectangle",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_rugRound.obj",
+   "name": "Rug Round",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_rugRounded.obj",
+   "name": "Rug Rounded",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_rugSquare.obj",
+   "name": "Rug Square",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_shower.obj",
+   "name": "Shower",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_sideTable.obj",
+   "name": "Side Table",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_sideTableDrawers.obj",
+   "name": "Side Table Drawers",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_speaker.obj",
+   "name": "Speaker",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_speakerSmall.obj",
+   "name": "Speaker Small",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_stoolBar.obj",
+   "name": "Stool Bar",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_stoolBarSquare.obj",
+   "name": "Stool Bar Square",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_table.obj",
+   "name": "Table",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_tableCloth.obj",
+   "name": "Table Cloth",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_tableCoffee.obj",
+   "name": "Table Coffee",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_tableCoffeeGlass.obj",
+   "name": "Table Coffee Glass",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_tableCoffeeGlassSquare.obj",
+   "name": "Table Coffee Glass Square",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_tableCoffeeSquare.obj",
+   "name": "Table Coffee Square",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_tableCross.obj",
+   "name": "Table Cross",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_tableCrossCloth.obj",
+   "name": "Table Cross Cloth",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_tableGlass.obj",
+   "name": "Table Glass",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_tableRound.obj",
+   "name": "Table Round",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_televisionAntenna.obj",
+   "name": "Television Antenna",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_televisionModern.obj",
+   "name": "Television Modern",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_televisionVintage.obj",
+   "name": "Television Vintage",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_toilet.obj",
+   "name": "Toilet",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_trashcan.obj",
+   "name": "Trashcan",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_wall.obj",
+   "name": "Wall",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_wallCorner.obj",
+   "name": "Wall Corner",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_wallCornerRond.obj",
+   "name": "Wall Corner Rond",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_wallDoorway.obj",
+   "name": "Wall Doorway",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_wallDoorwayWide.obj",
+   "name": "Wall Doorway Wide",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_wallHalf.obj",
+   "name": "Wall Half",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_wallWindow.obj",
+   "name": "Wall Window",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_wallWindowSlide.obj",
+   "name": "Wall Window Slide",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_washer.obj",
+   "name": "Washer",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "furn_washerDryerStacked.obj",
+   "name": "Washer Dryer Stacked",
+   "category": "Furniture",
+   "source": "Kenney Furniture Kit"
+  },
+  {
+   "file": "nature_bed.obj",
+   "name": "Bed",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bed_floor.obj",
+   "name": "Bed floor",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_center_stone.obj",
+   "name": "Bridge center stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_center_stoneRound.obj",
+   "name": "Bridge center stone Round",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_center_wood.obj",
+   "name": "Bridge center wood",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_center_woodRound.obj",
+   "name": "Bridge center wood Round",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_side_stone.obj",
+   "name": "Bridge side stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_side_stoneRound.obj",
+   "name": "Bridge side stone Round",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_side_wood.obj",
+   "name": "Bridge side wood",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_side_woodRound.obj",
+   "name": "Bridge side wood Round",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_stone.obj",
+   "name": "Bridge stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_stoneNarrow.obj",
+   "name": "Bridge stone Narrow",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_stoneRound.obj",
+   "name": "Bridge stone Round",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_stoneRoundNarrow.obj",
+   "name": "Bridge stone Round Narrow",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_wood.obj",
+   "name": "Bridge wood",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_woodNarrow.obj",
+   "name": "Bridge wood Narrow",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_woodRound.obj",
+   "name": "Bridge wood Round",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_bridge_woodRoundNarrow.obj",
+   "name": "Bridge wood Round Narrow",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cactus_short.obj",
+   "name": "Cactus short",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cactus_tall.obj",
+   "name": "Cactus tall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_campfire_bricks.obj",
+   "name": "Campfire bricks",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_campfire_logs.obj",
+   "name": "Campfire logs",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_campfire_planks.obj",
+   "name": "Campfire planks",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_campfire_stones.obj",
+   "name": "Campfire stones",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_canoe.obj",
+   "name": "Canoe",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_canoe_paddle.obj",
+   "name": "Canoe paddle",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_blockCave_rock.obj",
+   "name": "Cliff block Cave rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_blockCave_stone.obj",
+   "name": "Cliff block Cave stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_blockDiagonal_rock.obj",
+   "name": "Cliff block Diagonal rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_blockDiagonal_stone.obj",
+   "name": "Cliff block Diagonal stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_blockHalf_rock.obj",
+   "name": "Cliff block Half rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_blockHalf_stone.obj",
+   "name": "Cliff block Half stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_blockQuarter_rock.obj",
+   "name": "Cliff block Quarter rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_blockQuarter_stone.obj",
+   "name": "Cliff block Quarter stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_blockSlopeHalfWalls_rock.obj",
+   "name": "Cliff block Slope Half Walls rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_blockSlopeHalfWalls_stone.obj",
+   "name": "Cliff block Slope Half Walls stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_blockSlopeWalls_rock.obj",
+   "name": "Cliff block Slope Walls rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_blockSlopeWalls_stone.obj",
+   "name": "Cliff block Slope Walls stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_blockSlope_rock.obj",
+   "name": "Cliff block Slope rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_blockSlope_stone.obj",
+   "name": "Cliff block Slope stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_block_rock.obj",
+   "name": "Cliff block rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_block_stone.obj",
+   "name": "Cliff block stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_cave_rock.obj",
+   "name": "Cliff cave rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_cave_stone.obj",
+   "name": "Cliff cave stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_cornerInnerLarge_rock.obj",
+   "name": "Cliff corner Inner Large rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_cornerInnerLarge_stone.obj",
+   "name": "Cliff corner Inner Large stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_cornerInnerTop_rock.obj",
+   "name": "Cliff corner Inner Top rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_cornerInnerTop_stone.obj",
+   "name": "Cliff corner Inner Top stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_cornerInner_rock.obj",
+   "name": "Cliff corner Inner rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_cornerInner_stone.obj",
+   "name": "Cliff corner Inner stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_cornerLarge_rock.obj",
+   "name": "Cliff corner Large rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_cornerLarge_stone.obj",
+   "name": "Cliff corner Large stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_cornerTop_rock.obj",
+   "name": "Cliff corner Top rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_cornerTop_stone.obj",
+   "name": "Cliff corner Top stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_corner_rock.obj",
+   "name": "Cliff corner rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_corner_stone.obj",
+   "name": "Cliff corner stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_diagonal_rock.obj",
+   "name": "Cliff diagonal rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_diagonal_stone.obj",
+   "name": "Cliff diagonal stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_halfCornerInner_rock.obj",
+   "name": "Cliff half Corner Inner rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_halfCornerInner_stone.obj",
+   "name": "Cliff half Corner Inner stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_halfCorner_rock.obj",
+   "name": "Cliff half Corner rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_halfCorner_stone.obj",
+   "name": "Cliff half Corner stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_half_rock.obj",
+   "name": "Cliff half rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_half_stone.obj",
+   "name": "Cliff half stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_large_rock.obj",
+   "name": "Cliff large rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_large_stone.obj",
+   "name": "Cliff large stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_rock.obj",
+   "name": "Cliff rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_stepsCornerInner_rock.obj",
+   "name": "Cliff steps Corner Inner rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_stepsCornerInner_stone.obj",
+   "name": "Cliff steps Corner Inner stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_stepsCorner_rock.obj",
+   "name": "Cliff steps Corner rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_stepsCorner_stone.obj",
+   "name": "Cliff steps Corner stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_steps_rock.obj",
+   "name": "Cliff steps rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_steps_stone.obj",
+   "name": "Cliff steps stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_stone.obj",
+   "name": "Cliff stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_topDiagonal_rock.obj",
+   "name": "Cliff top Diagonal rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_topDiagonal_stone.obj",
+   "name": "Cliff top Diagonal stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_top_rock.obj",
+   "name": "Cliff top rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_top_stone.obj",
+   "name": "Cliff top stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_waterfallTop_rock.obj",
+   "name": "Cliff waterfall Top rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_waterfallTop_stone.obj",
+   "name": "Cliff waterfall Top stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_waterfall_rock.obj",
+   "name": "Cliff waterfall rock",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_cliff_waterfall_stone.obj",
+   "name": "Cliff waterfall stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crop_carrot.obj",
+   "name": "Crop carrot",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crop_melon.obj",
+   "name": "Crop melon",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crop_pumpkin.obj",
+   "name": "Crop pumpkin",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crop_turnip.obj",
+   "name": "Crop turnip",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_bambooStageA.obj",
+   "name": "Crops bamboo Stage A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_bambooStageB.obj",
+   "name": "Crops bamboo Stage B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_cornStageA.obj",
+   "name": "Crops corn Stage A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_cornStageB.obj",
+   "name": "Crops corn Stage B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_cornStageC.obj",
+   "name": "Crops corn Stage C",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_cornStageD.obj",
+   "name": "Crops corn Stage D",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_dirtDoubleRow.obj",
+   "name": "Crops dirt Double Row",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_dirtDoubleRowCorner.obj",
+   "name": "Crops dirt Double Row Corner",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_dirtDoubleRowEnd.obj",
+   "name": "Crops dirt Double Row End",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_dirtRow.obj",
+   "name": "Crops dirt Row",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_dirtRowCorner.obj",
+   "name": "Crops dirt Row Corner",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_dirtRowEnd.obj",
+   "name": "Crops dirt Row End",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_dirtSingle.obj",
+   "name": "Crops dirt Single",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_leafsStageA.obj",
+   "name": "Crops leafs Stage A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_leafsStageB.obj",
+   "name": "Crops leafs Stage B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_wheatStageA.obj",
+   "name": "Crops wheat Stage A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_crops_wheatStageB.obj",
+   "name": "Crops wheat Stage B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_fence_bend.obj",
+   "name": "Fence bend",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_fence_bendCenter.obj",
+   "name": "Fence bend Center",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_fence_corner.obj",
+   "name": "Fence corner",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_fence_gate.obj",
+   "name": "Fence gate",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_fence_planks.obj",
+   "name": "Fence planks",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_fence_planksDouble.obj",
+   "name": "Fence planks Double",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_fence_simple.obj",
+   "name": "Fence simple",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_fence_simpleCenter.obj",
+   "name": "Fence simple Center",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_fence_simpleDiagonal.obj",
+   "name": "Fence simple Diagonal",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_fence_simpleDiagonalCenter.obj",
+   "name": "Fence simple Diagonal Center",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_fence_simpleHigh.obj",
+   "name": "Fence simple High",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_fence_simpleLow.obj",
+   "name": "Fence simple Low",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_flower_purpleA.obj",
+   "name": "Flower purple A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_flower_purpleB.obj",
+   "name": "Flower purple B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_flower_purpleC.obj",
+   "name": "Flower purple C",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_flower_redA.obj",
+   "name": "Flower red A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_flower_redB.obj",
+   "name": "Flower red B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_flower_redC.obj",
+   "name": "Flower red C",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_flower_yellowA.obj",
+   "name": "Flower yellow A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_flower_yellowB.obj",
+   "name": "Flower yellow B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_flower_yellowC.obj",
+   "name": "Flower yellow C",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_grass.obj",
+   "name": "Grass",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_grass_large.obj",
+   "name": "Grass large",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_grass_leafs.obj",
+   "name": "Grass leafs",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_grass_leafsLarge.obj",
+   "name": "Grass leafs Large",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_grass.obj",
+   "name": "Ground grass",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_pathBend.obj",
+   "name": "Ground path Bend",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_pathBendBank.obj",
+   "name": "Ground path Bend Bank",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_pathCorner.obj",
+   "name": "Ground path Corner",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_pathCornerSmall.obj",
+   "name": "Ground path Corner Small",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_pathCross.obj",
+   "name": "Ground path Cross",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_pathEnd.obj",
+   "name": "Ground path End",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_pathEndClosed.obj",
+   "name": "Ground path End Closed",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_pathOpen.obj",
+   "name": "Ground path Open",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_pathRocks.obj",
+   "name": "Ground path Rocks",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_pathSide.obj",
+   "name": "Ground path Side",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_pathSideOpen.obj",
+   "name": "Ground path Side Open",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_pathSplit.obj",
+   "name": "Ground path Split",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_pathStraight.obj",
+   "name": "Ground path Straight",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_pathTile.obj",
+   "name": "Ground path Tile",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_riverBend.obj",
+   "name": "Ground river Bend",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_riverBendBank.obj",
+   "name": "Ground river Bend Bank",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_riverCorner.obj",
+   "name": "Ground river Corner",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_riverCornerSmall.obj",
+   "name": "Ground river Corner Small",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_riverCross.obj",
+   "name": "Ground river Cross",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_riverEnd.obj",
+   "name": "Ground river End",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_riverEndClosed.obj",
+   "name": "Ground river End Closed",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_riverOpen.obj",
+   "name": "Ground river Open",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_riverRocks.obj",
+   "name": "Ground river Rocks",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_riverSide.obj",
+   "name": "Ground river Side",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_riverSideOpen.obj",
+   "name": "Ground river Side Open",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_riverSplit.obj",
+   "name": "Ground river Split",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_riverStraight.obj",
+   "name": "Ground river Straight",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_ground_riverTile.obj",
+   "name": "Ground river Tile",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_hanging_moss.obj",
+   "name": "Hanging moss",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_lily_large.obj",
+   "name": "Lily large",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_lily_small.obj",
+   "name": "Lily small",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_log.obj",
+   "name": "Log",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_log_large.obj",
+   "name": "Log large",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_log_stack.obj",
+   "name": "Log stack",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_log_stackLarge.obj",
+   "name": "Log stack Large",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_mushroom_red.obj",
+   "name": "Mushroom red",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_mushroom_redGroup.obj",
+   "name": "Mushroom red Group",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_mushroom_redTall.obj",
+   "name": "Mushroom red Tall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_mushroom_tan.obj",
+   "name": "Mushroom tan",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_mushroom_tanGroup.obj",
+   "name": "Mushroom tan Group",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_mushroom_tanTall.obj",
+   "name": "Mushroom tan Tall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_path_stone.obj",
+   "name": "Path stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_path_stoneCircle.obj",
+   "name": "Path stone Circle",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_path_stoneCorner.obj",
+   "name": "Path stone Corner",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_path_stoneEnd.obj",
+   "name": "Path stone End",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_path_wood.obj",
+   "name": "Path wood",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_path_woodCorner.obj",
+   "name": "Path wood Corner",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_path_woodEnd.obj",
+   "name": "Path wood End",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_plant_bush.obj",
+   "name": "Plant bush",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_plant_bushDetailed.obj",
+   "name": "Plant bush Detailed",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_plant_bushLarge.obj",
+   "name": "Plant bush Large",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_plant_bushLargeTriangle.obj",
+   "name": "Plant bush Large Triangle",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_plant_bushSmall.obj",
+   "name": "Plant bush Small",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_plant_bushTriangle.obj",
+   "name": "Plant bush Triangle",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_plant_flatShort.obj",
+   "name": "Plant flat Short",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_plant_flatTall.obj",
+   "name": "Plant flat Tall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_platform_beach.obj",
+   "name": "Platform beach",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_platform_grass.obj",
+   "name": "Platform grass",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_platform_stone.obj",
+   "name": "Platform stone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_pot_large.obj",
+   "name": "Pot large",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_pot_small.obj",
+   "name": "Pot small",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_largeA.obj",
+   "name": "Rock large A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_largeB.obj",
+   "name": "Rock large B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_largeC.obj",
+   "name": "Rock large C",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_largeD.obj",
+   "name": "Rock large D",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_largeE.obj",
+   "name": "Rock large E",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_largeF.obj",
+   "name": "Rock large F",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_smallA.obj",
+   "name": "Rock small A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_smallB.obj",
+   "name": "Rock small B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_smallC.obj",
+   "name": "Rock small C",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_smallD.obj",
+   "name": "Rock small D",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_smallE.obj",
+   "name": "Rock small E",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_smallF.obj",
+   "name": "Rock small F",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_smallFlatA.obj",
+   "name": "Rock small Flat A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_smallFlatB.obj",
+   "name": "Rock small Flat B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_smallFlatC.obj",
+   "name": "Rock small Flat C",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_smallG.obj",
+   "name": "Rock small G",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_smallH.obj",
+   "name": "Rock small H",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_smallI.obj",
+   "name": "Rock small I",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_smallTopA.obj",
+   "name": "Rock small Top A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_smallTopB.obj",
+   "name": "Rock small Top B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_tallA.obj",
+   "name": "Rock tall A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_tallB.obj",
+   "name": "Rock tall B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_tallC.obj",
+   "name": "Rock tall C",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_tallD.obj",
+   "name": "Rock tall D",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_tallE.obj",
+   "name": "Rock tall E",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_tallF.obj",
+   "name": "Rock tall F",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_tallG.obj",
+   "name": "Rock tall G",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_tallH.obj",
+   "name": "Rock tall H",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_tallI.obj",
+   "name": "Rock tall I",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_rock_tallJ.obj",
+   "name": "Rock tall J",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_sign.obj",
+   "name": "Sign",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_statue_block.obj",
+   "name": "Statue block",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_statue_column.obj",
+   "name": "Statue column",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_statue_columnDamaged.obj",
+   "name": "Statue column Damaged",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_statue_head.obj",
+   "name": "Statue head",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_statue_obelisk.obj",
+   "name": "Statue obelisk",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_statue_ring.obj",
+   "name": "Statue ring",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_largeA.obj",
+   "name": "Stone large A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_largeB.obj",
+   "name": "Stone large B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_largeC.obj",
+   "name": "Stone large C",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_largeD.obj",
+   "name": "Stone large D",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_largeE.obj",
+   "name": "Stone large E",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_largeF.obj",
+   "name": "Stone large F",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_smallA.obj",
+   "name": "Stone small A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_smallB.obj",
+   "name": "Stone small B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_smallC.obj",
+   "name": "Stone small C",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_smallD.obj",
+   "name": "Stone small D",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_smallE.obj",
+   "name": "Stone small E",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_smallF.obj",
+   "name": "Stone small F",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_smallFlatA.obj",
+   "name": "Stone small Flat A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_smallFlatB.obj",
+   "name": "Stone small Flat B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_smallFlatC.obj",
+   "name": "Stone small Flat C",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_smallG.obj",
+   "name": "Stone small G",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_smallH.obj",
+   "name": "Stone small H",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_smallI.obj",
+   "name": "Stone small I",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_smallTopA.obj",
+   "name": "Stone small Top A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_smallTopB.obj",
+   "name": "Stone small Top B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_tallA.obj",
+   "name": "Stone tall A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_tallB.obj",
+   "name": "Stone tall B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_tallC.obj",
+   "name": "Stone tall C",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_tallD.obj",
+   "name": "Stone tall D",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_tallE.obj",
+   "name": "Stone tall E",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_tallF.obj",
+   "name": "Stone tall F",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_tallG.obj",
+   "name": "Stone tall G",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_tallH.obj",
+   "name": "Stone tall H",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_tallI.obj",
+   "name": "Stone tall I",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stone_tallJ.obj",
+   "name": "Stone tall J",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stump_old.obj",
+   "name": "Stump old",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stump_oldTall.obj",
+   "name": "Stump old Tall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stump_round.obj",
+   "name": "Stump round",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stump_roundDetailed.obj",
+   "name": "Stump round Detailed",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stump_square.obj",
+   "name": "Stump square",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stump_squareDetailed.obj",
+   "name": "Stump square Detailed",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_stump_squareDetailedWide.obj",
+   "name": "Stump square Detailed Wide",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tent_detailedClosed.obj",
+   "name": "Tent detailed Closed",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tent_detailedOpen.obj",
+   "name": "Tent detailed Open",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tent_smallClosed.obj",
+   "name": "Tent small Closed",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tent_smallOpen.obj",
+   "name": "Tent small Open",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_blocks.obj",
+   "name": "Tree blocks",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_blocks_dark.obj",
+   "name": "Tree blocks dark",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_blocks_fall.obj",
+   "name": "Tree blocks fall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_cone.obj",
+   "name": "Tree cone",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_cone_dark.obj",
+   "name": "Tree cone dark",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_cone_fall.obj",
+   "name": "Tree cone fall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_default.obj",
+   "name": "Tree default",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_default_dark.obj",
+   "name": "Tree default dark",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_default_fall.obj",
+   "name": "Tree default fall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_detailed.obj",
+   "name": "Tree detailed",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_detailed_dark.obj",
+   "name": "Tree detailed dark",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_detailed_fall.obj",
+   "name": "Tree detailed fall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_fat.obj",
+   "name": "Tree fat",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_fat_darkh.obj",
+   "name": "Tree fat darkh",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_fat_fall.obj",
+   "name": "Tree fat fall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_oak.obj",
+   "name": "Tree oak",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_oak_dark.obj",
+   "name": "Tree oak dark",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_oak_fall.obj",
+   "name": "Tree oak fall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_palm.obj",
+   "name": "Tree palm",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_palmBend.obj",
+   "name": "Tree palm Bend",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_palmDetailedShort.obj",
+   "name": "Tree palm Detailed Short",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_palmDetailedTall.obj",
+   "name": "Tree palm Detailed Tall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_palmShort.obj",
+   "name": "Tree palm Short",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_palmTall.obj",
+   "name": "Tree palm Tall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineDefaultA.obj",
+   "name": "Tree pine Default A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineDefaultB.obj",
+   "name": "Tree pine Default B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineGroundA.obj",
+   "name": "Tree pine Ground A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineGroundB.obj",
+   "name": "Tree pine Ground B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineRoundA.obj",
+   "name": "Tree pine Round A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineRoundB.obj",
+   "name": "Tree pine Round B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineRoundC.obj",
+   "name": "Tree pine Round C",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineRoundD.obj",
+   "name": "Tree pine Round D",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineRoundE.obj",
+   "name": "Tree pine Round E",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineRoundF.obj",
+   "name": "Tree pine Round F",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineSmallA.obj",
+   "name": "Tree pine Small A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineSmallB.obj",
+   "name": "Tree pine Small B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineSmallC.obj",
+   "name": "Tree pine Small C",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineSmallD.obj",
+   "name": "Tree pine Small D",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineTallA.obj",
+   "name": "Tree pine Tall A",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineTallA_detailed.obj",
+   "name": "Tree pine Tall A detailed",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineTallB.obj",
+   "name": "Tree pine Tall B",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineTallB_detailed.obj",
+   "name": "Tree pine Tall B detailed",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineTallC.obj",
+   "name": "Tree pine Tall C",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineTallC_detailed.obj",
+   "name": "Tree pine Tall C detailed",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineTallD.obj",
+   "name": "Tree pine Tall D",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_pineTallD_detailed.obj",
+   "name": "Tree pine Tall D detailed",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_plateau.obj",
+   "name": "Tree plateau",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_plateau_dark.obj",
+   "name": "Tree plateau dark",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_plateau_fall.obj",
+   "name": "Tree plateau fall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_simple.obj",
+   "name": "Tree simple",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_simple_dark.obj",
+   "name": "Tree simple dark",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_simple_fall.obj",
+   "name": "Tree simple fall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_small.obj",
+   "name": "Tree small",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_small_dark.obj",
+   "name": "Tree small dark",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_small_fall.obj",
+   "name": "Tree small fall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_tall.obj",
+   "name": "Tree tall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_tall_dark.obj",
+   "name": "Tree tall dark",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_tall_fall.obj",
+   "name": "Tree tall fall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_thin.obj",
+   "name": "Tree thin",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_thin_dark.obj",
+   "name": "Tree thin dark",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "nature_tree_thin_fall.obj",
+   "name": "Tree thin fall",
+   "category": "Nature",
+   "source": "Kenney Nature Kit 2.1"
+  },
+  {
+   "file": "food_advocado-half.obj",
+   "name": "Advocado half",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_apple-half.obj",
+   "name": "Apple half",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_apple.obj",
+   "name": "Apple",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_avocado.obj",
+   "name": "Avocado",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_bacon-raw.obj",
+   "name": "Bacon raw",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_bacon.obj",
+   "name": "Bacon",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_bag-flat.obj",
+   "name": "Bag flat",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_bag.obj",
+   "name": "Bag",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_banana.obj",
+   "name": "Banana",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_barrel.obj",
+   "name": "Barrel",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_beet.obj",
+   "name": "Beet",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_bottle-ketchup.obj",
+   "name": "Bottle ketchup",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_bottle-musterd.obj",
+   "name": "Bottle musterd",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_bottle-oil.obj",
+   "name": "Bottle oil",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_bowl-broth.obj",
+   "name": "Bowl broth",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_bowl-cereal.obj",
+   "name": "Bowl cereal",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_bowl-soup.obj",
+   "name": "Bowl soup",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_bowl.obj",
+   "name": "Bowl",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_bread.obj",
+   "name": "Bread",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_broccoli.obj",
+   "name": "Broccoli",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_burger-cheese-double.obj",
+   "name": "Burger cheese double",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_burger-cheese.obj",
+   "name": "Burger cheese",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_burger-double.obj",
+   "name": "Burger double",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_burger.obj",
+   "name": "Burger",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cabbage.obj",
+   "name": "Cabbage",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cake-birthday.obj",
+   "name": "Cake birthday",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cake-slicer.obj",
+   "name": "Cake slicer",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cake.obj",
+   "name": "Cake",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_can-open.obj",
+   "name": "Can open",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_can-small.obj",
+   "name": "Can small",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_can.obj",
+   "name": "Can",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_candy-bar-wrapper.obj",
+   "name": "Candy bar wrapper",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_candy-bar.obj",
+   "name": "Candy bar",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_carrot.obj",
+   "name": "Carrot",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_carton-small.obj",
+   "name": "Carton small",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_carton.obj",
+   "name": "Carton",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cauliflower.obj",
+   "name": "Cauliflower",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_celery-stick.obj",
+   "name": "Celery stick",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cheese-cut.obj",
+   "name": "Cheese cut",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cheese-slicer.obj",
+   "name": "Cheese slicer",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cheese.obj",
+   "name": "Cheese",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cherries.obj",
+   "name": "Cherries",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_chinese.obj",
+   "name": "Chinese",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_chocolate-wrapper.obj",
+   "name": "Chocolate wrapper",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_chocolate.obj",
+   "name": "Chocolate",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_chopstic-decorative.obj",
+   "name": "Chopstic decorative",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_chopstick.obj",
+   "name": "Chopstick",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cocktail.obj",
+   "name": "Cocktail",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_coconut-half.obj",
+   "name": "Coconut half",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_coconut.obj",
+   "name": "Coconut",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cookie-chocolate.obj",
+   "name": "Cookie chocolate",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cookie.obj",
+   "name": "Cookie",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cooking-fork.obj",
+   "name": "Cooking fork",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cooking-knife-chopping.obj",
+   "name": "Cooking knife chopping",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cooking-knife.obj",
+   "name": "Cooking knife",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cooking-spatula.obj",
+   "name": "Cooking spatula",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cooking-spoon.obj",
+   "name": "Cooking spoon",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_corn-dog.obj",
+   "name": "Corn dog",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_corn.obj",
+   "name": "Corn",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_croissant.obj",
+   "name": "Croissant",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cup-coffee.obj",
+   "name": "Cup coffee",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cup-saucer.obj",
+   "name": "Cup saucer",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cup-tea.obj",
+   "name": "Cup tea",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cup.obj",
+   "name": "Cup",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cupcake.obj",
+   "name": "Cupcake",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cutting-board-japanese.obj",
+   "name": "Cutting board japanese",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cutting-board-round.obj",
+   "name": "Cutting board round",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_cutting-board.obj",
+   "name": "Cutting board",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_dim-sum.obj",
+   "name": "Dim sum",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_donut-chocolate.obj",
+   "name": "Donut chocolate",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_donut-sprinkles.obj",
+   "name": "Donut sprinkles",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_donut.obj",
+   "name": "Donut",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_egg-cooked.obj",
+   "name": "Egg cooked",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_egg-cup.obj",
+   "name": "Egg cup",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_egg-half.obj",
+   "name": "Egg half",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_egg.obj",
+   "name": "Egg",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_eggplant.obj",
+   "name": "Eggplant",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_fish-bones.obj",
+   "name": "Fish bones",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_fish.obj",
+   "name": "Fish",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_frappe.obj",
+   "name": "Frappe",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_fries-empty.obj",
+   "name": "Fries empty",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_fries.obj",
+   "name": "Fries",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_frikandel-speciaal.obj",
+   "name": "Frikandel speciaal",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_frying-pan-lid.obj",
+   "name": "Frying pan lid",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_frying-pan.obj",
+   "name": "Frying pan",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_ginger-bread-cutter.obj",
+   "name": "Ginger bread cutter",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_ginger-bread.obj",
+   "name": "Ginger bread",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_glass-wine.obj",
+   "name": "Glass wine",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_glass.obj",
+   "name": "Glass",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_grapes.obj",
+   "name": "Grapes",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_honey.obj",
+   "name": "Honey",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_hot-dog-raw.obj",
+   "name": "Hot dog raw",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_hot-dog.obj",
+   "name": "Hot dog",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_ice-cream-cne.obj",
+   "name": "Ice cream cne",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_ice-cream-cup.obj",
+   "name": "Ice cream cup",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_ice-cream-scoop-chocolate.obj",
+   "name": "Ice cream scoop chocolate",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_ice-cream-scoop-mint.obj",
+   "name": "Ice cream scoop mint",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_ice-cream.obj",
+   "name": "Ice cream",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_knife-block.obj",
+   "name": "Knife block",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_leek.obj",
+   "name": "Leek",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_lemon-half.obj",
+   "name": "Lemon half",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_lemon.obj",
+   "name": "Lemon",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_loaf-baguette.obj",
+   "name": "Loaf baguette",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_loaf-round.obj",
+   "name": "Loaf round",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_loaf.obj",
+   "name": "Loaf",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_lollypop.obj",
+   "name": "Lollypop",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_maki-roe.obj",
+   "name": "Maki roe",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_maki-salmon.obj",
+   "name": "Maki salmon",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_maki-vegetable.obj",
+   "name": "Maki vegetable",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_meat-cooked.obj",
+   "name": "Meat cooked",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_meat-patty.obj",
+   "name": "Meat patty",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_meat-raw.obj",
+   "name": "Meat raw",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_meat-ribs.obj",
+   "name": "Meat ribs",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_meat-sausage.obj",
+   "name": "Meat sausage",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_meat-tenderizer.obj",
+   "name": "Meat tenderizer",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_mincemeat-pie.obj",
+   "name": "Mincemeat pie",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_mortar-pestle.obj",
+   "name": "Mortar pestle",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_mortar.obj",
+   "name": "Mortar",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_muffin.obj",
+   "name": "Muffin",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_mug.obj",
+   "name": "Mug",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_mushroom-half.obj",
+   "name": "Mushroom half",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_mushroom.obj",
+   "name": "Mushroom",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_mussel-open.obj",
+   "name": "Mussel open",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_mussel.obj",
+   "name": "Mussel",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_onion-half.obj",
+   "name": "Onion half",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_onion.obj",
+   "name": "Onion",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_orange.obj",
+   "name": "Orange",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pan-stew.obj",
+   "name": "Pan stew",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pan.obj",
+   "name": "Pan",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pancakes.obj",
+   "name": "Pancakes",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_paprika-slice.obj",
+   "name": "Paprika slice",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_paprika.obj",
+   "name": "Paprika",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_peanut-butter.obj",
+   "name": "Peanut butter",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pear-half.obj",
+   "name": "Pear half",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pear.obj",
+   "name": "Pear",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pepper-mill.obj",
+   "name": "Pepper mill",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pepper.obj",
+   "name": "Pepper",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pie.obj",
+   "name": "Pie",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pineapple.obj",
+   "name": "Pineapple",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pizza-box.obj",
+   "name": "Pizza box",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pizza-cutter.obj",
+   "name": "Pizza cutter",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pizza.obj",
+   "name": "Pizza",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_plate-broken.obj",
+   "name": "Plate broken",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_plate-deep.obj",
+   "name": "Plate deep",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_plate-dinner.obj",
+   "name": "Plate dinner",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_plate-rectangle.obj",
+   "name": "Plate rectangle",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_plate-sauerkraut.obj",
+   "name": "Plate sauerkraut",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_plate.obj",
+   "name": "Plate",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_popsicle-chocolate.obj",
+   "name": "Popsicle chocolate",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_popsicle-stick.obj",
+   "name": "Popsicle stick",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_popsicle.obj",
+   "name": "Popsicle",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pot-lid.obj",
+   "name": "Pot lid",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pot-stew-lid.obj",
+   "name": "Pot stew lid",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pot-stew.obj",
+   "name": "Pot stew",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pot.obj",
+   "name": "Pot",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pudding.obj",
+   "name": "Pudding",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pumpkin-basic.obj",
+   "name": "Pumpkin basic",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_pumpkin.obj",
+   "name": "Pumpkin",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_radish.obj",
+   "name": "Radish",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_rice-ball.obj",
+   "name": "Rice ball",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_rollingPin.obj",
+   "name": "Rolling Pin",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_salad.obj",
+   "name": "Salad",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_sandwich.obj",
+   "name": "Sandwich",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_sausage-half.obj",
+   "name": "Sausage half",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_sausage.obj",
+   "name": "Sausage",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_shaker-pepper.obj",
+   "name": "Shaker pepper",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_shaker-salt.obj",
+   "name": "Shaker salt",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_skewer-vegetables.obj",
+   "name": "Skewer vegetables",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_skewer.obj",
+   "name": "Skewer",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_soda-bottle.obj",
+   "name": "Soda bottle",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_soda-can-crushed.obj",
+   "name": "Soda can crushed",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_soda-can.obj",
+   "name": "Soda can",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_soda-glass.obj",
+   "name": "Soda glass",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_soda.obj",
+   "name": "Soda",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_soy.obj",
+   "name": "Soy",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_steamer.obj",
+   "name": "Steamer",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_strawberry.obj",
+   "name": "Strawberry",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_styrofoam-dinner.obj",
+   "name": "Styrofoam dinner",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_styrofoam.obj",
+   "name": "Styrofoam",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_sub.obj",
+   "name": "Sub",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_sundae.obj",
+   "name": "Sundae",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_sushi-egg.obj",
+   "name": "Sushi egg",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_sushi-salmon.obj",
+   "name": "Sushi salmon",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_taco.obj",
+   "name": "Taco",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_tajine-lid.obj",
+   "name": "Tajine lid",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_tajine.obj",
+   "name": "Tajine",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_tomato-slice.obj",
+   "name": "Tomato slice",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_tomato.obj",
+   "name": "Tomato",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_turkey.obj",
+   "name": "Turkey",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_utensil-fork.obj",
+   "name": "Utensil fork",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_utensil-knife.obj",
+   "name": "Utensil knife",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_utensil-spoon.obj",
+   "name": "Utensil spoon",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_waffle.obj",
+   "name": "Waffle",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_watermelon.obj",
+   "name": "Watermelon",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_whipped-cream.obj",
+   "name": "Whipped cream",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_whisk.obj",
+   "name": "Whisk",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_whole-ham.obj",
+   "name": "Whole ham",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_wholer-ham.obj",
+   "name": "Wholer ham",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_wine-red.obj",
+   "name": "Wine red",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "food_wine-white.obj",
+   "name": "Wine white",
+   "category": "Food",
+   "source": "Kenney Food Kit"
+  },
+  {
+   "file": "car_ambulance.obj",
+   "name": "Ambulance",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_box.obj",
+   "name": "Box",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_cone-flat.obj",
+   "name": "Cone flat",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_cone.obj",
+   "name": "Cone",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_debris-bolt.obj",
+   "name": "Debris bolt",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_debris-bumper.obj",
+   "name": "Debris bumper",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_debris-door-window.obj",
+   "name": "Debris door window",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_debris-door.obj",
+   "name": "Debris door",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_debris-drivetrain-axle.obj",
+   "name": "Debris drivetrain axle",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_debris-drivetrain.obj",
+   "name": "Debris drivetrain",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_debris-nut.obj",
+   "name": "Debris nut",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_debris-plate-a.obj",
+   "name": "Debris plate a",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_debris-plate-b.obj",
+   "name": "Debris plate b",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_debris-plate-small-a.obj",
+   "name": "Debris plate small a",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_debris-plate-small-b.obj",
+   "name": "Debris plate small b",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_debris-spoiler-a.obj",
+   "name": "Debris spoiler a",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_debris-spoiler-b.obj",
+   "name": "Debris spoiler b",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_debris-tire.obj",
+   "name": "Debris tire",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_delivery-flat.obj",
+   "name": "Delivery flat",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_delivery.obj",
+   "name": "Delivery",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_firetruck.obj",
+   "name": "Firetruck",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_garbage-truck.obj",
+   "name": "Garbage truck",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_hatchback-sports.obj",
+   "name": "Hatchback sports",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_kart-oobi.obj",
+   "name": "Kart oobi",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_kart-oodi.obj",
+   "name": "Kart oodi",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_kart-ooli.obj",
+   "name": "Kart ooli",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_kart-oopi.obj",
+   "name": "Kart oopi",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_kart-oozi.obj",
+   "name": "Kart oozi",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_police.obj",
+   "name": "Police",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_race-future.obj",
+   "name": "Race future",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_race.obj",
+   "name": "Race",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_sedan-sports.obj",
+   "name": "Sedan sports",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_sedan.obj",
+   "name": "Sedan",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_suv-luxury.obj",
+   "name": "Suv luxury",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_suv.obj",
+   "name": "Suv",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_taxi.obj",
+   "name": "Taxi",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_tractor-police.obj",
+   "name": "Tractor police",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_tractor-shovel.obj",
+   "name": "Tractor shovel",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_tractor.obj",
+   "name": "Tractor",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_truck-flat.obj",
+   "name": "Truck flat",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_truck.obj",
+   "name": "Truck",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_van.obj",
+   "name": "Van",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_wheel-dark.obj",
+   "name": "Wheel dark",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_wheel-default.obj",
+   "name": "Wheel default",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_wheel-racing.obj",
+   "name": "Wheel racing",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_wheel-tractor-back.obj",
+   "name": "Wheel tractor back",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_wheel-tractor-dark-back.obj",
+   "name": "Wheel tractor dark back",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_wheel-tractor-dark-front.obj",
+   "name": "Wheel tractor dark front",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_wheel-tractor-front.obj",
+   "name": "Wheel tractor front",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "car_wheel-truck.obj",
+   "name": "Wheel truck",
+   "category": "Vehicles",
+   "source": "Kenney Car Kit 3.1"
+  },
+  {
+   "file": "holiday_bench-short.obj",
+   "name": "Bench short",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_bench.obj",
+   "name": "Bench",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-corner-bottom.obj",
+   "name": "Cabin corner bottom",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-corner-logs.obj",
+   "name": "Cabin corner logs",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-corner.obj",
+   "name": "Cabin corner",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-door-rotate.obj",
+   "name": "Cabin door rotate",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-doorway-center.obj",
+   "name": "Cabin doorway center",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-doorway-left.obj",
+   "name": "Cabin doorway left",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-doorway-right.obj",
+   "name": "Cabin doorway right",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-doorway.obj",
+   "name": "Cabin doorway",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-fence.obj",
+   "name": "Cabin fence",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-overhang-door-rotate.obj",
+   "name": "Cabin overhang door rotate",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-overhang-doorway.obj",
+   "name": "Cabin overhang doorway",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-roof-chimney.obj",
+   "name": "Cabin roof chimney",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-roof-corner.obj",
+   "name": "Cabin roof corner",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-roof-dormer.obj",
+   "name": "Cabin roof dormer",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-roof-point.obj",
+   "name": "Cabin roof point",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-roof-snow-chimney.obj",
+   "name": "Cabin roof snow chimney",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-roof-snow-corner.obj",
+   "name": "Cabin roof snow corner",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-roof-snow-dormer.obj",
+   "name": "Cabin roof snow dormer",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-roof-snow-point.obj",
+   "name": "Cabin roof snow point",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-roof-snow.obj",
+   "name": "Cabin roof snow",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-roof-top.obj",
+   "name": "Cabin roof top",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-roof.obj",
+   "name": "Cabin roof",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-wall-low.obj",
+   "name": "Cabin wall low",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-wall-roof-center.obj",
+   "name": "Cabin wall roof center",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-wall-roof.obj",
+   "name": "Cabin wall roof",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-wall-wreath.obj",
+   "name": "Cabin wall wreath",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-wall.obj",
+   "name": "Cabin wall",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-window-a.obj",
+   "name": "Cabin window a",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-window-b.obj",
+   "name": "Cabin window b",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-window-c.obj",
+   "name": "Cabin window c",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_cabin-window-large.obj",
+   "name": "Cabin window large",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_candy-cane-green.obj",
+   "name": "Candy cane green",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_candy-cane-red.obj",
+   "name": "Candy cane red",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_festivus-pole.obj",
+   "name": "Festivus pole",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_floor-stone.obj",
+   "name": "Floor stone",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_floor-wood-snow.obj",
+   "name": "Floor wood snow",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_floor-wood.obj",
+   "name": "Floor wood",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_gingerbread-man.obj",
+   "name": "Gingerbread man",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_gingerbread-woman.obj",
+   "name": "Gingerbread woman",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_hanukkah-dreidel.obj",
+   "name": "Hanukkah dreidel",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_hanukkah-menorah-candles.obj",
+   "name": "Hanukkah menorah candles",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_hanukkah-menorah.obj",
+   "name": "Hanukkah menorah",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_kwanzaa-kikombe.obj",
+   "name": "Kwanzaa kikombe",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_kwanzaa-kinara-alternative.obj",
+   "name": "Kwanzaa kinara alternative",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_kwanzaa-kinara.obj",
+   "name": "Kwanzaa kinara",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_lantern-hanging.obj",
+   "name": "Lantern hanging",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_lantern.obj",
+   "name": "Lantern",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_lights-colored.obj",
+   "name": "Lights colored",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_lights-green.obj",
+   "name": "Lights green",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_lights-red.obj",
+   "name": "Lights red",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_nutcracker.obj",
+   "name": "Nutcracker",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_present-a-cube.obj",
+   "name": "Present a cube",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_present-a-rectangle.obj",
+   "name": "Present a rectangle",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_present-a-round.obj",
+   "name": "Present a round",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_present-b-cube.obj",
+   "name": "Present b cube",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_present-b-rectangle.obj",
+   "name": "Present b rectangle",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_present-b-round.obj",
+   "name": "Present b round",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_reindeer.obj",
+   "name": "Reindeer",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_rocks-large.obj",
+   "name": "Rocks large",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_rocks-medium.obj",
+   "name": "Rocks medium",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_rocks-small.obj",
+   "name": "Rocks small",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_sled-long.obj",
+   "name": "Sled long",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_sled.obj",
+   "name": "Sled",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_snow-bunker.obj",
+   "name": "Snow bunker",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_snow-flat-large.obj",
+   "name": "Snow flat large",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_snow-flat.obj",
+   "name": "Snow flat",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_snow-pile.obj",
+   "name": "Snow pile",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_snowflake-a.obj",
+   "name": "Snowflake a",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_snowflake-b.obj",
+   "name": "Snowflake b",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_snowflake-c.obj",
+   "name": "Snowflake c",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_snowman-hat.obj",
+   "name": "Snowman hat",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_snowman.obj",
+   "name": "Snowman",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_sock-green-cane.obj",
+   "name": "Sock green cane",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_sock-green.obj",
+   "name": "Sock green",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_sock-red-cane.obj",
+   "name": "Sock red cane",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_sock-red.obj",
+   "name": "Sock red",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_train-locomotive.obj",
+   "name": "Train locomotive",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_train-tender.obj",
+   "name": "Train tender",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_train-wagon-flat-short.obj",
+   "name": "Train wagon flat short",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_train-wagon-flat.obj",
+   "name": "Train wagon flat",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_train-wagon-logs.obj",
+   "name": "Train wagon logs",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_train-wagon-short.obj",
+   "name": "Train wagon short",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_train-wagon.obj",
+   "name": "Train wagon",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_trainset-rail-bend.obj",
+   "name": "Trainset rail bend",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_trainset-rail-corner.obj",
+   "name": "Trainset rail corner",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_trainset-rail-detailed-bend.obj",
+   "name": "Trainset rail detailed bend",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_trainset-rail-detailed-corner.obj",
+   "name": "Trainset rail detailed corner",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_trainset-rail-detailed-straight.obj",
+   "name": "Trainset rail detailed straight",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_trainset-rail-straight.obj",
+   "name": "Trainset rail straight",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_tree-decorated-snow.obj",
+   "name": "Tree decorated snow",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_tree-decorated.obj",
+   "name": "Tree decorated",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_tree-snow-a.obj",
+   "name": "Tree snow a",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_tree-snow-b.obj",
+   "name": "Tree snow b",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_tree-snow-c.obj",
+   "name": "Tree snow c",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_tree.obj",
+   "name": "Tree",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_wreath-decorated.obj",
+   "name": "Wreath decorated",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "holiday_wreath.obj",
+   "name": "Wreath",
+   "category": "Holiday",
+   "source": "Kenney Holiday Kit"
+  },
+  {
+   "file": "camp_barrel-open.obj",
+   "name": "Barrel open",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_barrel.obj",
+   "name": "Barrel",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_bedroll-frame.obj",
+   "name": "Bedroll frame",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_bedroll-packed.obj",
+   "name": "Bedroll packed",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_bedroll.obj",
+   "name": "Bedroll",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_bottle-large.obj",
+   "name": "Bottle large",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_bottle.obj",
+   "name": "Bottle",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_box-large-open.obj",
+   "name": "Box large open",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_box-large.obj",
+   "name": "Box large",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_box-open.obj",
+   "name": "Box open",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_box.obj",
+   "name": "Box",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_bucket.obj",
+   "name": "Bucket",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_campfire-fishing-stand.obj",
+   "name": "Campfire fishing stand",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_campfire-pit.obj",
+   "name": "Campfire pit",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_campfire-stand.obj",
+   "name": "Campfire stand",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_chest.obj",
+   "name": "Chest",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_fence-doorway.obj",
+   "name": "Fence doorway",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_fence-fortified.obj",
+   "name": "Fence fortified",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_fence.obj",
+   "name": "Fence",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_fish-large.obj",
+   "name": "Fish large",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_fish.obj",
+   "name": "Fish",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_floor-hole.obj",
+   "name": "Floor hole",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_floor-old.obj",
+   "name": "Floor old",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_floor.obj",
+   "name": "Floor",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_grass-large.obj",
+   "name": "Grass large",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_grass.obj",
+   "name": "Grass",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_metal-panel-narrow.obj",
+   "name": "Metal panel narrow",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_metal-panel-screws-half.obj",
+   "name": "Metal panel screws half",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_metal-panel-screws-narrow.obj",
+   "name": "Metal panel screws narrow",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_metal-panel-screws.obj",
+   "name": "Metal panel screws",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_metal-panel.obj",
+   "name": "Metal panel",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_patch-grass-large.obj",
+   "name": "Patch grass large",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_patch-grass.obj",
+   "name": "Patch grass",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_resource-planks.obj",
+   "name": "Resource planks",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_resource-stone-large.obj",
+   "name": "Resource stone large",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_resource-stone.obj",
+   "name": "Resource stone",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_resource-wood.obj",
+   "name": "Resource wood",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_rock-a.obj",
+   "name": "Rock a",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_rock-b.obj",
+   "name": "Rock b",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_rock-c.obj",
+   "name": "Rock c",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_rock-flat-grass.obj",
+   "name": "Rock flat grass",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_rock-flat.obj",
+   "name": "Rock flat",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_rock-sand-a.obj",
+   "name": "Rock sand a",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_rock-sand-b.obj",
+   "name": "Rock sand b",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_rock-sand-c.obj",
+   "name": "Rock sand c",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_signpost-single.obj",
+   "name": "Signpost single",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_signpost.obj",
+   "name": "Signpost",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_structure-canvas.obj",
+   "name": "Structure canvas",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_structure-floor.obj",
+   "name": "Structure floor",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_structure-metal-doorway.obj",
+   "name": "Structure metal doorway",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_structure-metal-floor.obj",
+   "name": "Structure metal floor",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_structure-metal-roof.obj",
+   "name": "Structure metal roof",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_structure-metal-wall.obj",
+   "name": "Structure metal wall",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_structure-metal.obj",
+   "name": "Structure metal",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_structure-roof.obj",
+   "name": "Structure roof",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_structure.obj",
+   "name": "Structure",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tent-canvas-half.obj",
+   "name": "Tent canvas half",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tent-canvas.obj",
+   "name": "Tent canvas",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tent.obj",
+   "name": "Tent",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tool-axe-upgraded.obj",
+   "name": "Tool axe upgraded",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tool-axe.obj",
+   "name": "Tool axe",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tool-hammer-upgraded.obj",
+   "name": "Tool hammer upgraded",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tool-hammer.obj",
+   "name": "Tool hammer",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tool-hoe-upgraded.obj",
+   "name": "Tool hoe upgraded",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tool-hoe.obj",
+   "name": "Tool hoe",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tool-pickaxe-upgraded.obj",
+   "name": "Tool pickaxe upgraded",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tool-pickaxe.obj",
+   "name": "Tool pickaxe",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tool-shovel-upgraded.obj",
+   "name": "Tool shovel upgraded",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tool-shovel.obj",
+   "name": "Tool shovel",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tree-autumn-tall.obj",
+   "name": "Tree autumn tall",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tree-autumn-trunk.obj",
+   "name": "Tree autumn trunk",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tree-autumn.obj",
+   "name": "Tree autumn",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tree-log-small.obj",
+   "name": "Tree log small",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tree-log.obj",
+   "name": "Tree log",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tree-tall.obj",
+   "name": "Tree tall",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tree-trunk.obj",
+   "name": "Tree trunk",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_tree.obj",
+   "name": "Tree",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_workbench-anvil.obj",
+   "name": "Workbench anvil",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_workbench-grind.obj",
+   "name": "Workbench grind",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "camp_workbench.obj",
+   "name": "Workbench",
+   "category": "Camping and tools",
+   "source": "Kenney Survival Kit"
+  },
+  {
+   "file": "space_alien.obj",
+   "name": "Alien",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_alienBones.obj",
+   "name": "Alien Bones",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_astronaut.obj",
+   "name": "Astronaut",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_barrel.obj",
+   "name": "Barrel",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_barrelLarge.obj",
+   "name": "Barrel Large",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_buildingCorner.obj",
+   "name": "Building Corner",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_buildingCorridor.obj",
+   "name": "Building Corridor",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_buildingCorridorOpen.obj",
+   "name": "Building Corridor Open",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_buildingCorridorOpenEnd.obj",
+   "name": "Building Corridor Open End",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_buildingOpen.obj",
+   "name": "Building Open",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_console.obj",
+   "name": "Console",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_consoleCorner.obj",
+   "name": "Console Corner",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_consoleScreen.obj",
+   "name": "Console Screen",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_crater.obj",
+   "name": "Crater",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_craterLarge.obj",
+   "name": "Crater Large",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_frameHigh.obj",
+   "name": "Frame High",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_frameHighTile.obj",
+   "name": "Frame High Tile",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_frameLow.obj",
+   "name": "Frame Low",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_frameLowTile.obj",
+   "name": "Frame Low Tile",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_groundTile.obj",
+   "name": "Ground Tile",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_groundTileRough.obj",
+   "name": "Ground Tile Rough",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_itemWeapon.obj",
+   "name": "Item Weapon",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_laserSabel.obj",
+   "name": "Laser Sabel",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_laserSabelOff.obj",
+   "name": "Laser Sabel Off",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalFence.obj",
+   "name": "Metal Fence",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalFenceCorner.obj",
+   "name": "Metal Fence Corner",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalFenceDouble.obj",
+   "name": "Metal Fence Double",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalStructure.obj",
+   "name": "Metal Structure",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalStructureBottom.obj",
+   "name": "Metal Structure Bottom",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalStructureCross.obj",
+   "name": "Metal Structure Cross",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalTile.obj",
+   "name": "Metal Tile",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalTileConnectCenter.obj",
+   "name": "Metal Tile Connect Center",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalTileConnectCorner.obj",
+   "name": "Metal Tile Connect Corner",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalTileConnectCornerInner.obj",
+   "name": "Metal Tile Connect Corner Inner",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalTileConnectEnd.obj",
+   "name": "Metal Tile Connect End",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalTileConnectSide.obj",
+   "name": "Metal Tile Connect Side",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalTileConnectStraight.obj",
+   "name": "Metal Tile Connect Straight",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalTileCorner.obj",
+   "name": "Metal Tile Corner",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalTileDouble.obj",
+   "name": "Metal Tile Double",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalTileLarge.obj",
+   "name": "Metal Tile Large",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_metalTileSmall.obj",
+   "name": "Metal Tile Small",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_meteorFull.obj",
+   "name": "Meteor Full",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_meteorFullRound.obj",
+   "name": "Meteor Full Round",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_meteorHalf.obj",
+   "name": "Meteor Half",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_pipeCorner.obj",
+   "name": "Pipe Corner",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_pipeCornerDiagonal.obj",
+   "name": "Pipe Corner Diagonal",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_pipeOpening.obj",
+   "name": "Pipe Opening",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_pipeRamp.obj",
+   "name": "Pipe Ramp",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_pipeSplit.obj",
+   "name": "Pipe Split",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_pipeStand.obj",
+   "name": "Pipe Stand",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_pipeStandStraightLiner.obj",
+   "name": "Pipe Stand Straight Liner",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_pipeStandStraightLinerEnd.obj",
+   "name": "Pipe Stand Straight Liner End",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_pipeStraight.obj",
+   "name": "Pipe Straight",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_pipeStraightLiner.obj",
+   "name": "Pipe Straight Liner",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_portal.obj",
+   "name": "Portal",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_robot.obj",
+   "name": "Robot",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_rocks.obj",
+   "name": "Rocks",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_rocksOre.obj",
+   "name": "Rocks Ore",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_rocksSmall.obj",
+   "name": "Rocks Small",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_rocksSmallOre.obj",
+   "name": "Rocks Small Ore",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_rocksTall.obj",
+   "name": "Rocks Tall",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_rocksTallOre.obj",
+   "name": "Rocks Tall Ore",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_satelliteDish.obj",
+   "name": "Satellite Dish",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_satelliteDishAntenna.obj",
+   "name": "Satellite Dish Antenna",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_satelliteDishLarge.obj",
+   "name": "Satellite Dish Large",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_spaceCraft1.obj",
+   "name": "Space Craft1",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_spaceCraft2.obj",
+   "name": "Space Craft2",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_spaceCraft3.obj",
+   "name": "Space Craft3",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_spaceCraft4.obj",
+   "name": "Space Craft4",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_spaceCraft5.obj",
+   "name": "Space Craft5",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_spaceCraft6.obj",
+   "name": "Space Craft6",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_spaceCraftStand.obj",
+   "name": "Space Craft Stand",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_stairs.obj",
+   "name": "Stairs",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_stairsLong.obj",
+   "name": "Stairs Long",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_station.obj",
+   "name": "Station",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "space_stationLarge.obj",
+   "name": "Station Large",
+   "category": "Space",
+   "source": "Kenney Space Kit"
+  },
+  {
+   "file": "castle_bridge-draw.obj",
+   "name": "Bridge draw",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_bridge-straight-pillar.obj",
+   "name": "Bridge straight pillar",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_bridge-straight.obj",
+   "name": "Bridge straight",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_door.obj",
+   "name": "Door",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_flag-banner-long.obj",
+   "name": "Flag banner long",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_flag-banner-short.obj",
+   "name": "Flag banner short",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_flag-pennant.obj",
+   "name": "Flag pennant",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_flag-wide.obj",
+   "name": "Flag wide",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_flag.obj",
+   "name": "Flag",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_gate.obj",
+   "name": "Gate",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_ground-hills.obj",
+   "name": "Ground hills",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_ground.obj",
+   "name": "Ground",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_metal-gate.obj",
+   "name": "Metal gate",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_rocks-large.obj",
+   "name": "Rocks large",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_rocks-small.obj",
+   "name": "Rocks small",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_siege-ballista-demolished.obj",
+   "name": "Siege ballista demolished",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_siege-ballista.obj",
+   "name": "Siege ballista",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_siege-catapult-demolished.obj",
+   "name": "Siege catapult demolished",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_siege-catapult.obj",
+   "name": "Siege catapult",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_siege-ram-demolished.obj",
+   "name": "Siege ram demolished",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_siege-ram.obj",
+   "name": "Siege ram",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_siege-tower-demolished.obj",
+   "name": "Siege tower demolished",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_siege-tower.obj",
+   "name": "Siege tower",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_siege-trebuchet-demolished.obj",
+   "name": "Siege trebuchet demolished",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_siege-trebuchet.obj",
+   "name": "Siege trebuchet",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_stairs-stone-square.obj",
+   "name": "Stairs stone square",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_stairs-stone.obj",
+   "name": "Stairs stone",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-base.obj",
+   "name": "Tower base",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-hexagon-base.obj",
+   "name": "Tower hexagon base",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-hexagon-mid.obj",
+   "name": "Tower hexagon mid",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-hexagon-roof-secondary.obj",
+   "name": "Tower hexagon roof secondary",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-hexagon-roof.obj",
+   "name": "Tower hexagon roof",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-hexagon-top-wood.obj",
+   "name": "Tower hexagon top wood",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-hexagon-top.obj",
+   "name": "Tower hexagon top",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-slant-roof.obj",
+   "name": "Tower slant roof",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-arch.obj",
+   "name": "Tower square arch",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-base-border.obj",
+   "name": "Tower square base border",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-base-color.obj",
+   "name": "Tower square base color",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-base.obj",
+   "name": "Tower square base",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-mid-color.obj",
+   "name": "Tower square mid color",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-mid-door.obj",
+   "name": "Tower square mid door",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-mid-open-simple.obj",
+   "name": "Tower square mid open simple",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-mid-open.obj",
+   "name": "Tower square mid open",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-mid-windows.obj",
+   "name": "Tower square mid windows",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-mid.obj",
+   "name": "Tower square mid",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-roof.obj",
+   "name": "Tower square roof",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-top-color.obj",
+   "name": "Tower square top color",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-top-roof-high-windows.obj",
+   "name": "Tower square top roof high windows",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-top-roof-high.obj",
+   "name": "Tower square top roof high",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-top-roof-rounded.obj",
+   "name": "Tower square top roof rounded",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-top-roof.obj",
+   "name": "Tower square top roof",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square-top.obj",
+   "name": "Tower square top",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-square.obj",
+   "name": "Tower square",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tower-top.obj",
+   "name": "Tower top",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tree-large.obj",
+   "name": "Tree large",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tree-log.obj",
+   "name": "Tree log",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tree-small.obj",
+   "name": "Tree small",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_tree-trunk.obj",
+   "name": "Tree trunk",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-corner-half-tower.obj",
+   "name": "Wall corner half tower",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-corner-half.obj",
+   "name": "Wall corner half",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-corner-slant.obj",
+   "name": "Wall corner slant",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-corner.obj",
+   "name": "Wall corner",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-doorway.obj",
+   "name": "Wall doorway",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-half-modular.obj",
+   "name": "Wall half modular",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-half.obj",
+   "name": "Wall half",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-narrow-corner.obj",
+   "name": "Wall narrow corner",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-narrow-gate.obj",
+   "name": "Wall narrow gate",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-narrow-stairs-rail.obj",
+   "name": "Wall narrow stairs rail",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-narrow-stairs.obj",
+   "name": "Wall narrow stairs",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-narrow-wood-fence.obj",
+   "name": "Wall narrow wood fence",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-narrow-wood.obj",
+   "name": "Wall narrow wood",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-narrow.obj",
+   "name": "Wall narrow",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-pillar.obj",
+   "name": "Wall pillar",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-stud.obj",
+   "name": "Wall stud",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall-to-narrow.obj",
+   "name": "Wall to narrow",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "castle_wall.obj",
+   "name": "Wall",
+   "category": "Castle",
+   "source": "Kenney Castle Kit"
+  },
+  {
+   "file": "grave_altar-stone.obj",
+   "name": "Altar stone",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_altar-wood.obj",
+   "name": "Altar wood",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_bench-damaged.obj",
+   "name": "Bench damaged",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_bench.obj",
+   "name": "Bench",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_border-pillar.obj",
+   "name": "Border pillar",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_brick-wall-curve-small.obj",
+   "name": "Brick wall curve small",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_brick-wall-curve.obj",
+   "name": "Brick wall curve",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_brick-wall-end.obj",
+   "name": "Brick wall end",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_brick-wall.obj",
+   "name": "Brick wall",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_candle-multiple.obj",
+   "name": "Candle multiple",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_candle.obj",
+   "name": "Candle",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_character-ghost.obj",
+   "name": "Character ghost",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_character-keeper.obj",
+   "name": "Character keeper",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_character-skeleton.obj",
+   "name": "Character skeleton",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_character-vampire.obj",
+   "name": "Character vampire",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_character-zombie.obj",
+   "name": "Character zombie",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_coffin-old.obj",
+   "name": "Coffin old",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_coffin.obj",
+   "name": "Coffin",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_column-large.obj",
+   "name": "Column large",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_cross-column.obj",
+   "name": "Cross column",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_cross-wood.obj",
+   "name": "Cross wood",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_cross.obj",
+   "name": "Cross",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_crypt-a.obj",
+   "name": "Crypt a",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_crypt-b.obj",
+   "name": "Crypt b",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_crypt-door.obj",
+   "name": "Crypt door",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_crypt-large-door.obj",
+   "name": "Crypt large door",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_crypt-large-roof.obj",
+   "name": "Crypt large roof",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_crypt-large.obj",
+   "name": "Crypt large",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_crypt-small-roof.obj",
+   "name": "Crypt small roof",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_crypt-small.obj",
+   "name": "Crypt small",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_crypt.obj",
+   "name": "Crypt",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_debris-wood.obj",
+   "name": "Debris wood",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_debris.obj",
+   "name": "Debris",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_detail-bowl.obj",
+   "name": "Detail bowl",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_detail-chalice.obj",
+   "name": "Detail chalice",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_detail-plate.obj",
+   "name": "Detail plate",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_fence-damaged.obj",
+   "name": "Fence damaged",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_fence-gate.obj",
+   "name": "Fence gate",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_fence.obj",
+   "name": "Fence",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_fire-basket.obj",
+   "name": "Fire basket",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_grave-border.obj",
+   "name": "Grave border",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_grave.obj",
+   "name": "Grave",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_gravestone-bevel.obj",
+   "name": "Gravestone bevel",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_gravestone-broken.obj",
+   "name": "Gravestone broken",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_gravestone-cross-large.obj",
+   "name": "Gravestone cross large",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_gravestone-cross.obj",
+   "name": "Gravestone cross",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_gravestone-debris.obj",
+   "name": "Gravestone debris",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_gravestone-decorative.obj",
+   "name": "Gravestone decorative",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_gravestone-roof.obj",
+   "name": "Gravestone roof",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_gravestone-round.obj",
+   "name": "Gravestone round",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_gravestone-wide.obj",
+   "name": "Gravestone wide",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_hay-bale-bundled.obj",
+   "name": "Hay bale bundled",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_hay-bale.obj",
+   "name": "Hay bale",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_iron-fence-bar.obj",
+   "name": "Iron fence bar",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_iron-fence-border-column.obj",
+   "name": "Iron fence border column",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_iron-fence-border-curve.obj",
+   "name": "Iron fence border curve",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_iron-fence-border-gate.obj",
+   "name": "Iron fence border gate",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_iron-fence-border.obj",
+   "name": "Iron fence border",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_iron-fence-curve.obj",
+   "name": "Iron fence curve",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_iron-fence-damaged.obj",
+   "name": "Iron fence damaged",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_iron-fence.obj",
+   "name": "Iron fence",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_lantern-candle.obj",
+   "name": "Lantern candle",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_lantern-glass.obj",
+   "name": "Lantern glass",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_lightpost-all.obj",
+   "name": "Lightpost all",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_lightpost-double.obj",
+   "name": "Lightpost double",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_lightpost-single.obj",
+   "name": "Lightpost single",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_pillar-large.obj",
+   "name": "Pillar large",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_pillar-obelisk.obj",
+   "name": "Pillar obelisk",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_pillar-small.obj",
+   "name": "Pillar small",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_pillar-square.obj",
+   "name": "Pillar square",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_pine-crooked.obj",
+   "name": "Pine crooked",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_pine-fall-crooked.obj",
+   "name": "Pine fall crooked",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_pine-fall.obj",
+   "name": "Pine fall",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_pine.obj",
+   "name": "Pine",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_pumpkin-carved.obj",
+   "name": "Pumpkin carved",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_pumpkin-tall-carved.obj",
+   "name": "Pumpkin tall carved",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_pumpkin-tall.obj",
+   "name": "Pumpkin tall",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_pumpkin.obj",
+   "name": "Pumpkin",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_road.obj",
+   "name": "Road",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_rocks-tall.obj",
+   "name": "Rocks tall",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_rocks.obj",
+   "name": "Rocks",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_shovel-dirt.obj",
+   "name": "Shovel dirt",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_shovel.obj",
+   "name": "Shovel",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_stone-wall-column.obj",
+   "name": "Stone wall column",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_stone-wall-curve.obj",
+   "name": "Stone wall curve",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_stone-wall-damaged.obj",
+   "name": "Stone wall damaged",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_stone-wall.obj",
+   "name": "Stone wall",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_trunk-long.obj",
+   "name": "Trunk long",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_trunk.obj",
+   "name": "Trunk",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_urn-round.obj",
+   "name": "Urn round",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "grave_urn-square.obj",
+   "name": "Urn square",
+   "category": "Graveyard",
+   "source": "Kenney Graveyard Kit 5.0"
+  },
+  {
+   "file": "pirate_barrel.obj",
+   "name": "Barrel",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_boat-row-large.obj",
+   "name": "Boat row large",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_boat-row-small.obj",
+   "name": "Boat row small",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_bottle-large.obj",
+   "name": "Bottle large",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_bottle.obj",
+   "name": "Bottle",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_cannon-ball.obj",
+   "name": "Cannon ball",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_cannon-mobile.obj",
+   "name": "Cannon mobile",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_cannon.obj",
+   "name": "Cannon",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_castle-door.obj",
+   "name": "Castle door",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_castle-gate.obj",
+   "name": "Castle gate",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_castle-wall.obj",
+   "name": "Castle wall",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_castle-window.obj",
+   "name": "Castle window",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_chest.obj",
+   "name": "Chest",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_crate-bottles.obj",
+   "name": "Crate bottles",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_crate.obj",
+   "name": "Crate",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_flag-high-pennant.obj",
+   "name": "Flag high pennant",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_flag-high.obj",
+   "name": "Flag high",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_flag-pennant.obj",
+   "name": "Flag pennant",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_flag-pirate-high-pennant.obj",
+   "name": "Flag pirate high pennant",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_flag-pirate-high.obj",
+   "name": "Flag pirate high",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_flag-pirate-pennant.obj",
+   "name": "Flag pirate pennant",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_flag-pirate.obj",
+   "name": "Flag pirate",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_flag.obj",
+   "name": "Flag",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_grass-patch.obj",
+   "name": "Grass patch",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_grass-plant.obj",
+   "name": "Grass plant",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_grass.obj",
+   "name": "Grass",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_hole.obj",
+   "name": "Hole",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_mast-ropes.obj",
+   "name": "Mast ropes",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_mast.obj",
+   "name": "Mast",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_palm-bend.obj",
+   "name": "Palm bend",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_palm-detailed-bend.obj",
+   "name": "Palm detailed bend",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_palm-detailed-straight.obj",
+   "name": "Palm detailed straight",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_palm-straight.obj",
+   "name": "Palm straight",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_patch-grass-foliage.obj",
+   "name": "Patch grass foliage",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_patch-grass.obj",
+   "name": "Patch grass",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_patch-sand-foliage.obj",
+   "name": "Patch sand foliage",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_patch-sand.obj",
+   "name": "Patch sand",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_platform-planks.obj",
+   "name": "Platform planks",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_platform.obj",
+   "name": "Platform",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_rocks-a.obj",
+   "name": "Rocks a",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_rocks-b.obj",
+   "name": "Rocks b",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_rocks-c.obj",
+   "name": "Rocks c",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_rocks-sand-a.obj",
+   "name": "Rocks sand a",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_rocks-sand-b.obj",
+   "name": "Rocks sand b",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_rocks-sand-c.obj",
+   "name": "Rocks sand c",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_ship-ghost.obj",
+   "name": "Ship ghost",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_ship-large.obj",
+   "name": "Ship large",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_ship-medium.obj",
+   "name": "Ship medium",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_ship-pirate-large.obj",
+   "name": "Ship pirate large",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_ship-pirate-medium.obj",
+   "name": "Ship pirate medium",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_ship-pirate-small.obj",
+   "name": "Ship pirate small",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_ship-small.obj",
+   "name": "Ship small",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_ship-wreck.obj",
+   "name": "Ship wreck",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_structure-fence-sides.obj",
+   "name": "Structure fence sides",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_structure-fence.obj",
+   "name": "Structure fence",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_structure-platform-dock-small.obj",
+   "name": "Structure platform dock small",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_structure-platform-dock.obj",
+   "name": "Structure platform dock",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_structure-platform-small.obj",
+   "name": "Structure platform small",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_structure-platform.obj",
+   "name": "Structure platform",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_structure-roof.obj",
+   "name": "Structure roof",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_structure.obj",
+   "name": "Structure",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_tool-paddle.obj",
+   "name": "Tool paddle",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_tool-shovel.obj",
+   "name": "Tool shovel",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_tower-base-door.obj",
+   "name": "Tower base door",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_tower-base.obj",
+   "name": "Tower base",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_tower-complete-large.obj",
+   "name": "Tower complete large",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_tower-complete-small.obj",
+   "name": "Tower complete small",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_tower-middle-windows.obj",
+   "name": "Tower middle windows",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_tower-middle.obj",
+   "name": "Tower middle",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_tower-roof.obj",
+   "name": "Tower roof",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_tower-top.obj",
+   "name": "Tower top",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  },
+  {
+   "file": "pirate_tower-watch.obj",
+   "name": "Tower watch",
+   "category": "Pirate",
+   "source": "Kenney Pirate Kit 2.1"
+  }
+ ]
+}
